@@ -32,9 +32,9 @@ projeto-formulario/
 
 ## O que aprendi
 
-- [ como validar campos com JavaScript]
-- [Flexbox, grid e media queries]
-- [ Uso do git]
+-  como validar campos com JavaScript
+- Flexbox, grid e media queries
+-  Uso do git
 
 ## Créditos
 
