@@ -45,15 +45,57 @@
     </div> <!--fim input-box --> 
 
     <div class="input-box">
-    <label for="name" class="form-label">Primeiro Nome</label>
+    <label for="email" class="form-label">Email</label>
     <div class="input-field">
-    <input type="text" name="name" id="name" class="form-control" placeholder="Seu nome">
-    <i class="fa-regular fa-user"></i>
+    <input type="email" name="email" id="email" class="form-control" placeholder="exemplo@gmail.com">
+    <i class="fa-regular fa-envelope"></i>
     </div> <!--fim input-field -->
-
     </div> <!--fim input-box --> 
 
+     <div class="input-box">
+    <label for="password" class="form-label">Senha</label>
+    <div class="input-field">
+    <input type="password" name="password" id="password" class="form-control" placeholder="*******">
+    <i class="fa-regular fa-eye-slash password-icon"></i>
+    </div> <!--fim input-field -->
+    </div> <!--fim input-box --> 
+
+   
+     <div class="input-box">
+    <label for="confirm-password" class="form-label">Confirmar Senha</label>
+    <div class="input-field">
+    <input type="confirm-password" name="confirm-password" id="confirm-password" class="form-control" placeholder="*******">
+    <i class="fa-regular fa-eye-slash password-icon"></i>
+    </div> <!--fim input-field -->
+    </div> <!--fim input-box --> 
+
+    <div class="radio-container">
+    <label class="form-label">
+    Gênero
+    </label>
+
+    <div id="gender-inputs">
+        <div class="radio-box">
+        <input type="radio" name="gender" id="female" class="form-control" value="female">
+        <label for="female" class="form-label">Feminino</label>
+        </div> <!--fim radio-box -->
+
+         <div class="radio-box">
+        <input type="radio" name="gender" id="male" class="form-control" value="male">
+        <label for="male" class="form-label">Masculino</label>
+        </div> <!--fim radio-box -->
+
+         <div class="radio-box">
+        <input type="radio" name="gender" id="Other" class="form-control" value="other">
+        <label for="Other" class="form-label">Outro</label>
+        </div> <!--fim radio-box -->
+    </div> <!--fim gender-inputs -->
+    </div> <!--fim radio-container -->
     </div> <!--fim input-container -->
+
+    <button type="submit" class="btn-default">
+        <i class="fa-solid fa-check"></i>
+        Criar Conta</button>
     </form>
 
     </main>
